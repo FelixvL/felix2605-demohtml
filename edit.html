@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EuroTrip Reisbureau | Medewerker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Medewerkerpagina</h1>
+      <p>Maak nieuwe reizen aan voor Europese steden.</p>
+      <nav>
+        <a href="index.html">Reizen</a>
+        <a href="edit.html" aria-current="page">Medewerker: reis aanmaken</a>
+      </nav>
+    </header>
+
+    <main class="container single-column">
+      <section class="form-card">
+        <h2>Nieuwe reis toevoegen</h2>
+        <form id="tripForm">
+          <label>
+            Stadsnaam
+            <input name="city" required placeholder="Bijv. Rome" />
+          </label>
+
+          <label>
+            Land
+            <input name="country" required placeholder="Bijv. Italië" />
+          </label>
+
+          <label>
+            Prijs per persoon (€)
+            <input name="price" type="number" min="1" required placeholder="Bijv. 699" />
+          </label>
+
+          <label>
+            Aantal dagen
+            <input name="days" type="number" min="1" required placeholder="Bijv. 5" />
+          </label>
+
+          <label>
+            Vertrekdatum
+            <input name="departure" type="date" required />
+          </label>
+
+          <label>
+            Omschrijving
+            <textarea
+              name="description"
+              rows="4"
+              required
+              placeholder="Beschrijf de highlights van de reis"
+            ></textarea>
+          </label>
+
+          <button type="submit">Reis aanmaken</button>
+        </form>
+        <p id="message" class="message"></p>
+      </section>
+
+      <section>
+        <h2>Huidig aanbod</h2>
+        <div id="previewList" class="card-grid"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

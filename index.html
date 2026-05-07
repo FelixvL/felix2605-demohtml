@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EuroTrip Reisbureau</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>EuroTrip Reisbureau</h1>
+      <p>Ontdek Europese stedentrips en bekijk alle reisdetails.</p>
+      <nav>
+        <a href="index.html" aria-current="page">Reizen</a>
+        <a href="edit.html">Medewerker: reis aanmaken</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section>
+        <h2>Beschikbare reizen</h2>
+        <div id="travelList" class="card-grid" aria-live="polite"></div>
+      </section>
+
+      <aside class="details-panel">
+        <h2>Reisdetails</h2>
+        <div id="travelDetails" class="empty-state">
+          Klik op een reis om hier de details te bekijken.
+        </div>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
